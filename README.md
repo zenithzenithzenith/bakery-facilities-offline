@@ -1,5 +1,7 @@
 # Bakery Facilities — B2B landing page
 
+**Live demo:** https://zenithzenithzenith.github.io/bakery-facilities-offline/
+
 A one-page site for a fictional supplier of bakery equipment and ingredients.
 Full-bleed hero footage, four capability cards with Lottie animations (sourcing,
 food safety, efficiency, support), a gallery, and a partner section.
