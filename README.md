@@ -1,4 +1,4 @@
-# Bakery Facilities — B2B landing page
+# Flourhouse — B2B bakery landing page
 
 **Live demo:** https://zenithzenithzenith.github.io/bakery-facilities-offline/
 
@@ -32,11 +32,19 @@ icons · lottie-web · Tailwind-style utility CSS.
 Four Google Fonts families, all SIL OFL 1.1. License texts sit next to the font
 files (`fonts/OFL-*.txt`).
 
+## Brand
+
+Flourhouse is a fictional brand invented for this demo. Every company name,
+address and phone number in the footer is made up; e-mail addresses use the
+reserved .example domain and phone numbers are placeholders. No real business
+is represented.
+
 ## License
 
-Code is MIT — see [LICENSE](LICENSE).
+Code, artwork, photography, video and the Lottie assets are MIT — see
+[LICENSE](LICENSE).
 
-Bundled libraries, fonts and photography are covered separately in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). GSAP is *not* MIT-licensed;
-the media and Lottie-authored visuals are not MIT-licensed either — supply your
-own photography and video if you reuse this page.
+Bundled third-party libraries and fonts keep their own licences, listed in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). GSAP is *not* MIT-licensed:
+its standard licence covers this demo's usage, but check the terms before
+shipping a commercial product built on this page.
